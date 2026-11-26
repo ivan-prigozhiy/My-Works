@@ -1,8 +1,6 @@
-import random
-
 value = [0, 100]
 x = int(input('Enter a number from 1 to 100: '))
-for attemps in range(999):
+for attemps in range(10**3):
     n = (value[1]-value[0])
     b = n//2+value[0]
     if input(f'Is your number bigger than {b}? (y/n)\n').strip().lower() == 'y':
